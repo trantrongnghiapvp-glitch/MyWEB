@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Tên bạn</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: #2c3e50;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #1abc9c;
+    }
+    /* Header */
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://picsum.photos/1600/400') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+    /* Projects - cards */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #1abc9c;
+    }
+    /* Contact form */
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    input, textarea {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+    button {
+      background: #1abc9c;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #16a085;
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">Giới thiệu</a>
+    <a href="#projects">Dự án</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Xin chào, tôi là Nghia</h1>
+    <p>Lập trình viên web & đam mê công nghệ</p>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>Về tôi</h2>
+    <p>Tôi yêu thích lập trình website hiện đại, ứng dụng web và chia sẻ kiến thức cho cộng đồng. 
+       Mục tiêu của tôi là trở thành một lập trình viên full-stack chuyên nghiệp.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Dự án</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Website Quản lý Sinh viên</h3>
+        <p>Một hệ thống quản lý sinh viên dùng ASP.NET MVC và SQL Server.</p>
+      </div>
+      <div class="card">
+        <h3>Ứng dụng Bán hàng</h3>
+        <p>Website thương mại điện tử đơn giản với giỏ hàng, thanh toán.</p>
+      </div>
+      <div class="card">
+        <h3>Blog cá nhân</h3>
+        <p>Nơi tôi chia sẻ bài viết về lập trình, mạng và công nghệ.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Liên hệ</h2>
+    <form>
+      <input type="text" placeholder="Tên của bạn" required>
+      <input type="email" placeholder="Email của bạn" required>
+      <textarea rows="5" placeholder="Nội dung..." required></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nghia | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
